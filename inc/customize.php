@@ -90,7 +90,7 @@ function movaone_customizer( $wp_customize ) {
 	$wp_customize->add_setting(
 		'cta_button_text',
 		array(
-			'default'           => 'CTA BUTTON',
+			'default'           => movaone_cta_default_text(),
 			'transport'         => 'refresh',
 			'sanitize_callback' => 'sanitize_text_field',
 		)

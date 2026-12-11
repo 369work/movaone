@@ -1,6 +1,6 @@
 # Movaone WordPress Theme
 
-**Version 3.5** | Author: [miroku](https://profiles.wordpress.org/369work/) | License: GPL v3
+**Version 3.6** | Author: [miroku](https://profiles.wordpress.org/369work/) | License: GPL v3
 
 ---
 
@@ -16,8 +16,8 @@ On desktop (1024px+), the left panel stays fixed while the right panel scrolls â
 a layout that feels native on smartphones and elegant on larger screens.
 
 - Requires at least: WordPress 6.6
-- Tested up to: WordPress 7.1
-- Requires PHP: 8.1
+- Tested up to: WordPress 7.2
+- Requires PHP: 7.4
 
 ---
 
@@ -50,7 +50,7 @@ When the area is empty, the site title and tagline are shown. Sites set up befor
 Go to **Appearance > Customize > Movaone Features** and use the color pickers for header background and text.
 
 ### CTA Button
-Set the button text and link in **Appearance > Customize > Movaone Features**.
+Set the button text and link in **Appearance > Customize > Movaone Features**. Leave the text empty to hide the button.
 
 ---
 
@@ -63,6 +63,15 @@ Set the button text and link in **Appearance > Customize > Movaone Features**.
 ---
 
 ## Changelog
+
+### 3.6
+- Tested up to: 7.2
+- Lowered the required PHP version to 7.4
+- The CTA button now shows "Contact" by default, and the text can be translated
+- Leaving the CTA Button Text empty now hides the button
+- Fixed: CTA Button Link values starting with `http://`, `mailto:` or `tel:` are no longer turned into links on your own site
+- Updated the sample Left Panel text shown on fresh sites
+- Fixed: a JavaScript error on the Widgets screen in the admin
 
 ### 3.5
 - Compressed the screenshot to reduce its file size

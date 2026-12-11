@@ -35,10 +35,13 @@
 						</a>
 					</div>
 					<div class="header__nav">
+						<?php $movaone_cta_text = movaone_cta_text(); ?>
+						<?php if ( '' !== $movaone_cta_text ) : ?>
 						<div class="header__link">
 							<a href="<?php echo esc_url( movaone_cta_link() ); ?>"
-								class="header__link__button"><?php echo esc_html( get_theme_mod( 'cta_button_text', 'CTA BUTTON' ) ); ?></a>
+								class="header__link__button"><?php echo esc_html( $movaone_cta_text ); ?></a>
 						</div>
+						<?php endif; ?>
 						<button data-collapse-toggle="header-menu-modal" type="button" class="header__menu__button"
 							aria-controls="header-menu-modal" aria-expanded="false">
 							<div class="bar"></div>

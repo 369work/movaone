@@ -29,6 +29,10 @@ document.addEventListener("DOMContentLoaded", function () {
     const menu = document.getElementById("header-menu-modal");
     const closeMenuButton = document.querySelector(".header__menu__close");
 
+    if (!menuButton || !menu || !closeMenuButton) {
+        return;
+    }
+
     // メニューの状態を管理
     let isMenuOpen = false;
 

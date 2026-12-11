@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Themes - Movaone\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/movaone\n"
-"POT-Creation-Date: 2026-10-27T21:04:27+09:00\n"
+"POT-Creation-Date: 2026-12-04T13:31:34+09:00\n"
 "PO-Revision-Date: +0000\n"
 "Language: ja_JP\n"
 "MIME-Version: 1.0\n"
@@ -25,8 +25,16 @@ msgstr "https://369theme.com/themes/movaone"
 
 #. Description of the theme
 #: style.css:6
-msgid "Movaone is a mobile-first WordPress theme with a clean Nordic-inspired design. Features a unique two-column layout with a fixed left panel and a scrollable right content area, fully customizable via the WordPress Customizer."
-msgstr "Movaone は、北欧風のすっきりとしたデザインの、モバイルファーストな WordPress テーマです。左に固定したパネルと、スクロールできる右のコンテンツエリアからなる独自の2カラムレイアウトが特長で、WordPress のカスタマイザーから自由にカスタマイズできます。"
+msgid ""
+"Movaone is a mobile-first WordPress theme with a clean Nordic-inspired "
+"design. Features a unique two-column layout with a fixed left panel and a "
+"scrollable right content area, fully customizable via the WordPress "
+"Customizer."
+msgstr ""
+"Movaone は、北欧風のすっきりとしたデザインの、モバイルファーストな WordPress "
+"テーマです。左に固定したパネルと、スクロールできる右のコンテンツエリアからな"
+"る独自の2カラムレイアウトが特長で、WordPress のカスタマイザーから自由にカスタ"
+"マイズできます。"
 
 #. Author of the theme
 #: style.css:4
@@ -133,43 +141,52 @@ msgstr "フッターメニュー"
 msgid "No image"
 msgstr "画像なし"
 
-#: functions.php:224
+#: functions.php:198
+msgid "Contact"
+msgstr "お問い合わせ"
+
+#: functions.php:239
 msgid "Left Panel"
 msgstr "左パネル"
 
-#: functions.php:226
-msgid "Shown in the fixed left panel on desktop and at the top of the page on mobile. When empty, the site title and tagline are shown."
-msgstr "PC では左に固定されるパネル、スマートフォンではページの上部に表示されます。空のときは、サイトのタイトルとキャッチフレーズが表示されます。"
+#: functions.php:241
+msgid ""
+"Shown in the fixed left panel on desktop and at the top of the page on "
+"mobile. When empty, the site title and tagline are shown."
+msgstr ""
+"PC では左に固定されるパネル、スマートフォンではページの上部に表示されます。空"
+"のときは、サイトのタイトルとキャッチフレーズが表示されます。"
 
-#: functions.php:248
-msgid "Smart"
-msgstr "スマートな"
+#. translators: First line of the three-line sample heading in the Left Panel ("Slow Living Notes").
+#: functions.php:264
+msgid "Slow"
+msgstr "ゆっくり"
 
-#: functions.php:249
-msgid "WEB"
-msgstr "ウェブ"
+#. translators: Second line of the three-line sample heading in the Left Panel ("Slow Living Notes"). Shown in the accent color.
+#: functions.php:266
+msgid "Living"
+msgstr "暮らす"
 
-#: functions.php:250
-msgid "Design"
-msgstr "デザイン"
+#. translators: Third line of the three-line sample heading in the Left Panel ("Slow Living Notes").
+#: functions.php:268
+msgid "Notes"
+msgstr "覚え書き"
 
-#: functions.php:251
-msgid "Movaone is a WordPress theme designed to be optimized for display on mobile devices such as smartphones."
-msgstr "Movaone は、スマートフォンなどのモバイル端末での表示に最適化して設計された WordPress テーマです。"
-
-#: functions.php:252
-msgid "This text is a Text widget in the Left Panel widget area. Replace it from Appearance > Widgets."
-msgstr "この文章は「左パネル」ウィジェットエリアのテキストウィジェットです。「外観 > ウィジェット」から書き換えてください。"
+#: functions.php:269
+msgid ""
+"Notes on the things we make, the rooms we live in, and the light that moves "
+"through them."
+msgstr "作っているもの、暮らしている部屋、そこを通っていく光についての覚え書き。"
 
 #: header.php:30
 msgid "Skip to content"
 msgstr "コンテンツへスキップ"
 
-#: header.php:47
+#: header.php:50
 msgid "Open main menu"
 msgstr "メインメニューを開く"
 
-#: header.php:82
+#: header.php:85
 msgid "Close main menu"
 msgstr "メインメニューを閉じる"
 
@@ -214,8 +231,12 @@ msgid "Getting Started"
 msgstr "はじめましょう"
 
 #: inc/theme-options.php:97
-msgid "To get started with the Movaone theme, you can customize the theme using the Customizer."
-msgstr "Movaone テーマを使い始めるにあたって、カスタマイザーを使用してテーマをカスタマイズできます。"
+msgid ""
+"To get started with the Movaone theme, you can customize the theme using the "
+"Customizer."
+msgstr ""
+"Movaone テーマを使い始めるにあたって、カスタマイザーを使用してテーマをカスタ"
+"マイズできます。"
 
 #: inc/theme-options.php:100 inc/theme-options.php:140
 msgid "Customize"
@@ -226,12 +247,20 @@ msgid "Basic usage of Movaone theme"
 msgstr "Movaone テーマの基本的な使い方"
 
 #: inc/theme-options.php:106
-msgid "Editing the left content section for PC display is done from the \"Left Panel Content\" page."
-msgstr "PC 表示の際の左コンテンツ部分の編集は、固定ページの「Left Panel Content」から行います。"
+msgid ""
+"Editing the left content section for PC display is done from the \"Left "
+"Panel Content\" page."
+msgstr ""
+"PC 表示の際の左コンテンツ部分の編集は、固定ページの「Left Panel Content」から"
+"行います。"
 
 #: inc/theme-options.php:108
-msgid "The Customizer allows you to easily customize the look of your site. You can customize the following elements:"
-msgstr "カスタマイザーを使用すると、サイトの外観を簡単にカスタマイズできます。次の要素をカスタマイズできます:"
+msgid ""
+"The Customizer allows you to easily customize the look of your site. You can "
+"customize the following elements:"
+msgstr ""
+"カスタマイザーを使用すると、サイトの外観を簡単にカスタマイズできます。次の要"
+"素をカスタマイズできます:"
 
 #: inc/theme-options.php:114
 msgid "Custom logo"
@@ -262,8 +291,12 @@ msgid "Theme Support"
 msgstr "テーマサポート"
 
 #: inc/theme-options.php:147
-msgid "If you have any questions or need help with the movaone theme, please visit the support page."
-msgstr "Movaone テーマに関してご質問やサポートが必要な場合は、サポートページをご覧ください。"
+msgid ""
+"If you have any questions or need help with the movaone theme, please visit "
+"the support page."
+msgstr ""
+"Movaone テーマに関してご質問やサポートが必要な場合は、サポートページをご覧く"
+"ださい。"
 
 #: inc/theme-options.php:150
 msgid "Go Details Page"
@@ -274,16 +307,24 @@ msgid "Review the Movaone Theme"
 msgstr "Movaone テーマのレビュー"
 
 #: inc/theme-options.php:156
-msgid "We would love to hear your feedback on the Movaone theme. Please take a moment to leave a review."
-msgstr "Movaone テーマに関するご意見をお待ちしております。ぜひレビューをお寄せください。"
+msgid ""
+"We would love to hear your feedback on the Movaone theme. Please take a "
+"moment to leave a review."
+msgstr ""
+"Movaone テーマに関するご意見をお待ちしております。ぜひレビューをお寄せくださ"
+"い。"
 
 #: inc/theme-options.php:160
 msgid "Leave a Review"
 msgstr "レビューを投稿"
 
 #: inc/widget/recent_posts.php:20
-msgid "Display Recent Posts with this widget or you can also use movaone Posts widget for more filters."
-msgstr "このウィジェットで最近の投稿を表示できます。もっと細かく絞り込むなら、Movaone 投稿ウィジェットも使えます。"
+msgid ""
+"Display Recent Posts with this widget or you can also use movaone Posts "
+"widget for more filters."
+msgstr ""
+"このウィジェットで最近の投稿を表示できます。もっと細かく絞り込むなら、"
+"Movaone 投稿ウィジェットも使えます。"
 
 #: inc/widget/recent_posts.php:22
 msgid "movaone Recent Posts Widget"

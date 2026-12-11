@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Movaone 3.5\n"
+"Project-Id-Version: Movaone 3.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/movaone\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-27T22:19:16+09:00\n"
+"POT-Creation-Date: 2026-12-04T13:31:34+09:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: movaone\n"
@@ -152,43 +152,46 @@ msgstr ""
 msgid "No image"
 msgstr ""
 
-#: functions.php:224
+#: functions.php:198
+msgid "Contact"
+msgstr ""
+
+#: functions.php:239
 msgid "Left Panel"
 msgstr ""
 
-#: functions.php:226
+#: functions.php:241
 msgid "Shown in the fixed left panel on desktop and at the top of the page on mobile. When empty, the site title and tagline are shown."
 msgstr ""
 
-#: functions.php:248
-msgid "Smart"
+#. translators: First line of the three-line sample heading in the Left Panel ("Slow Living Notes").
+#: functions.php:264
+msgid "Slow"
 msgstr ""
 
-#: functions.php:249
-msgid "WEB"
+#. translators: Second line of the three-line sample heading in the Left Panel ("Slow Living Notes"). Shown in the accent color.
+#: functions.php:266
+msgid "Living"
 msgstr ""
 
-#: functions.php:250
-msgid "Design"
+#. translators: Third line of the three-line sample heading in the Left Panel ("Slow Living Notes").
+#: functions.php:268
+msgid "Notes"
 msgstr ""
 
-#: functions.php:251
-msgid "Movaone is a WordPress theme designed to be optimized for display on mobile devices such as smartphones."
-msgstr ""
-
-#: functions.php:252
-msgid "This text is a Text widget in the Left Panel widget area. Replace it from Appearance > Widgets."
+#: functions.php:269
+msgid "Notes on the things we make, the rooms we live in, and the light that moves through them."
 msgstr ""
 
 #: header.php:30
 msgid "Skip to content"
 msgstr ""
 
-#: header.php:47
+#: header.php:50
 msgid "Open main menu"
 msgstr ""
 
-#: header.php:82
+#: header.php:85
 msgid "Close main menu"
 msgstr ""
 

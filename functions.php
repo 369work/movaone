@@ -180,13 +180,33 @@ add_filter( 'document_title_separator', 'movaone_document_title_separator' );
  * @return string
  */
 function movaone_cta_link() {
-	$cta_link = get_theme_mod( 'cta_button_link', '#main' );
-	if ( ! strstr( $cta_link, 'http' ) || ! strstr( $cta_link, 'https' ) ) {
-		$cta_link = home_url( $cta_link );
-	} else {
-		$cta_link = esc_url( $cta_link );
+	$cta_link = (string) get_theme_mod( 'cta_button_link', '#main' );
+	if ( wp_parse_url( $cta_link, PHP_URL_SCHEME ) ) {
+		return $cta_link;
 	}
-	return $cta_link;
+	return home_url( $cta_link );
+}
+
+/**
+ * Default text of the CTA button.
+ *
+ * @since 3.6
+ *
+ * @return string
+ */
+function movaone_cta_default_text() {
+	return __( 'Contact', 'movaone' );
+}
+
+/**
+ * CTA button text. An empty string hides the button.
+ *
+ * @since 3.6
+ *
+ * @return string
+ */
+function movaone_cta_text() {
+	return (string) get_theme_mod( 'cta_button_text', movaone_cta_default_text() );
 }
 
 /**
@@ -210,11 +230,6 @@ require get_template_directory() . '/inc/theme-options.php';
 
 /**
  * Register the Left Panel widget area.
- *
- * Until 3.2 the left panel read a page with the slug "aside", and the theme
- * created that page on every request when it was missing. Writing to the
- * database from a theme on every page load broke the WordPress.org theme
- * preview, so the panel is now a regular widget area.
  *
  * @since 3.3
  */
@@ -244,12 +259,14 @@ add_action( 'widgets_init', 'movaone_register_aside_area' );
  */
 function movaone_starter_content() {
 	$intro = sprintf(
-		'<h1>%1$s<br><span class="text-cyan">%2$s</span><br>%3$s</h1><p>%4$s</p><p>%5$s</p>',
-		esc_html__( 'Smart', 'movaone' ),
-		esc_html__( 'WEB', 'movaone' ),
-		esc_html__( 'Design', 'movaone' ),
-		esc_html__( 'Movaone is a WordPress theme designed to be optimized for display on mobile devices such as smartphones.', 'movaone' ),
-		esc_html__( 'This text is a Text widget in the Left Panel widget area. Replace it from Appearance > Widgets.', 'movaone' )
+		'<h1>%1$s<br><span class="text-cyan">%2$s</span><br>%3$s</h1><p>%4$s</p>',
+		/* translators: First line of the three-line sample heading in the Left Panel ("Slow Living Notes"). */
+		esc_html__( 'Slow', 'movaone' ),
+		/* translators: Second line of the three-line sample heading in the Left Panel ("Slow Living Notes"). Shown in the accent color. */
+		esc_html__( 'Living', 'movaone' ),
+		/* translators: Third line of the three-line sample heading in the Left Panel ("Slow Living Notes"). */
+		esc_html__( 'Notes', 'movaone' ),
+		esc_html__( 'Notes on the things we make, the rooms we live in, and the light that moves through them.', 'movaone' )
 	);
 
 	add_theme_support(
@@ -278,7 +295,7 @@ add_action( 'after_setup_theme', 'movaone_starter_content' );
  *
  * Shown in this order, so the panel is never empty:
  * 1. the Left Panel widget area
- * 2. the page with the slug "aside", for sites set up before 3.3 (read only)
+ * 2. a published page with the slug "aside" (read only)
  * 3. the site title and tagline
  *
  * @since 3.3
